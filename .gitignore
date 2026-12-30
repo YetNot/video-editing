@@ -1,0 +1,22 @@
+# Секреты и локальные настройки
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+.claude/settings.local.json
+
+# Системные файлы
+Thumbs.db
+.DS_Store
+
+# Исходники, ролики и кэш
+raw/
+renders/
+cache/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
